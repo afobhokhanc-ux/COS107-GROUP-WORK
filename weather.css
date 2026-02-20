@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #c9e7ff, #e6f4ff);
+}
+
+/* Layout */
+.dashboard {
+    display: flex;
+    height: 100vh;
+    padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 160px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.sidebar h3 {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.sidebar-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    font-size: 22px;
+}
+
+/* Middle Section */
+.middle {
+    flex: 1;
+    padding: 0 25px;
+}
+
+/* Search */
+.search-box {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 12px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    border: none;
+    margin-left: 10px;
+    width: 100%;
+    outline: none;
+    font-size: 16px;
+}
+
+/* City Cards */
+.city-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.city-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.weather-icon {
+    font-size: 25px;
+    margin-right: 10px;
+    color: orange;
+}
+
+.city-card h4 {
+    font-size: 18px;
+}
+
+.city-card p {
+    font-size: 14px;
+    color: gray;
+}
+
+.temp {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Recent */
+.recent-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.recent-card {
+    width: 110px;
+    height: 110px;
+    background: white;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+/* Right Panel */
+.right-panel {
+    width: 300px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.right-panel h2 {
+    font-size: 22px;
+}
+
+.rain {
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.big-weather {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.forecast {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.forecast i {
+    font-size: 20px;
+}
+
+.three-day {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.three-day li {
+    padding: 8px 0;
+}
