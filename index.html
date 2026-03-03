@@ -7,11 +7,10 @@
 
 <link rel="stylesheet" href="weather.css">
 
-<link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
-
 <div class="dashboard">
 
     <!-- Sidebar -->
@@ -40,34 +39,28 @@
 
             <div class="city-card">
                 <i class="fa-solid fa-sun weather-icon"></i>
-
                 <div>
                     <h4>Lagos</h4>
                     <p>10:00</p>
                 </div>
-
                 <span class="temp">31°</span>
             </div>
 
             <div class="city-card">
                 <i class="fa-solid fa-cloud-rain weather-icon"></i>
-
                 <div>
                     <h4>Ogun</h4>
                     <p>2:00</p>
                 </div>
-
                 <span class="temp">15°</span>
             </div>
 
             <div class="city-card">
                 <i class="fa-solid fa-cloud-sun weather-icon"></i>
-
                 <div>
                     <h4>Benin</h4>
                     <p>7:00</p>
                 </div>
-
                 <span class="temp">20°</span>
             </div>
 
@@ -134,6 +127,47 @@
     </div>
 
 </div>
+
+<!-- jQuery CDN -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+$(document).ready(function(){
+
+    // Click City Card → Update Right Panel
+    $(".city-card").click(function(){
+
+        $(".city-card").removeClass("active");
+        $(this).addClass("active");
+
+        let cityName = $(this).find("h4").text();
+        let temp = $(this).find(".temp").text();
+
+        $(".right-panel h2").text(cityName.toUpperCase());
+        $(".big-weather h1").text(temp);
+
+        $(".right-panel").hide().fadeIn(500);
+    });
+
+    // Search Filter
+    $(".search-box input").keyup(function(){
+
+        let value = $(this).val().toLowerCase();
+
+        $(".city-card").filter(function(){
+            $(this).toggle(
+                $(this).text().toLowerCase().indexOf(value) > -1
+            );
+        });
+    });
+
+    // Settings Icon Click
+    $(".fa-gear").click(function(){
+        alert("Settings page coming soon!");
+    });
+
+});
+</script>
 
 </body>
 </html>
